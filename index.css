@@ -11,85 +11,124 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
 }
 
 /* Weather Card */
 .weather-card {
-    width: 360px;
-    padding: 20px;
-    border-radius: 18px;
-    background: rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(15px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 380px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    box-shadow: 
+        0 10px 30px rgba(0,0,0,0.4),
+        inset 0 0 10px rgba(255,255,255,0.1);
     text-align: center;
     color: white;
+    transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
 }
 
 /* Heading */
 .weather-card h1 {
-    font-size: 20px;
-    margin-bottom: 15px;
+    font-size: 22px;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
 }
 
 /* Search Box */
 .search-box {
     display: flex;
-    gap: 8px;
-    margin-bottom: 15px;
+    gap: 10px;
+    margin-bottom: 18px;
 }
 
 /* Input */
 input {
     flex: 1;
-    padding: 8px;
-    border-radius: 20px;
+    padding: 10px;
+    border-radius: 25px;
     border: none;
     outline: none;
-    font-size: 13px;
+    font-size: 14px;
     text-align: center;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #ddd;
+}
+
+input:focus {
+    background: rgba(255,255,255,0.3);
 }
 
 /* Button */
 button {
-    padding: 8px 12px;
-    border-radius: 20px;
+    padding: 10px 14px;
+    border-radius: 25px;
     border: none;
     cursor: pointer;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: bold;
-    background: white;
-    color: #1e3c72;
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255,94,98,0.4);
 }
 
 /* Result Box */
 #result {
-    background: rgba(255, 255, 255, 0.18);
-    padding: 12px;
-    border-radius: 12px;
-    font-size: 13px;
-    line-height: 1.4;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 10px;
 }
 
 /* City Name */
 #result h3 {
-    font-size: 15px;
-    margin-bottom: 8px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
 }
 
 /* Weather Grid */
 .weather-data {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 6px;
+    gap: 8px;
     text-align: left;
 }
 
 /* Temperature Highlight */
 .temp {
-    font-size: 22px;
+    font-size: 28px;
     font-weight: bold;
     text-align: center;
-    margin: 6px 0;
+    margin: 10px 0;
+    color: #ffd369;
+}
+
+/* Small hover effect for data */
+.weather-data p {
+    padding: 5px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.weather-data p:hover {
+    background: rgba(255,255,255,0.1);
 }
