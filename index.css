@@ -1,0 +1,95 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Weather Card */
+.weather-card {
+    width: 360px;
+    padding: 20px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    color: white;
+}
+
+/* Heading */
+.weather-card h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* Input */
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Button */
+button {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    background: white;
+    color: #1e3c72;
+}
+
+/* Result Box */
+#result {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* City Name */
+#result h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* Weather Grid */
+.weather-data {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    text-align: left;
+}
+
+/* Temperature Highlight */
+.temp {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin: 6px 0;
+}
